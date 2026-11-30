@@ -835,14 +835,9 @@ section:nth-child(even) {
     font-size: 16px;
 }
 
-/* Second and subsequent roles stacked in one split column */
-.timeline-split-item p + .timeline-position {
+/* Second and subsequent roles stacked in one entry */
+.timeline-content p + .timeline-position {
     margin-top: 20px;
-}
-
-/* A second organisation stacked in the same split column */
-.timeline-split-item p + h3 {
-    margin-top: 32px;
 }
 
 /* Make the split layout responsive */
