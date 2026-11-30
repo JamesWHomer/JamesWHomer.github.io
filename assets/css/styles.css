@@ -840,6 +840,11 @@ section:nth-child(even) {
     margin-top: 20px;
 }
 
+/* A second organisation stacked in the same split column */
+.timeline-split-item p + h3 {
+    margin-top: 32px;
+}
+
 /* Make the split layout responsive */
 @media (max-width: 768px) {
     .split-content {
