@@ -22,6 +22,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }),
         about: () => ({
             html: 'James Watson Homer<br>' +
+                  'Software Engineer Intern at Anduril Industries<br>' +
                   'Computer Science Student at the University of Sydney<br>' +
                   'Born in Sydney, Australia<br><br>' +
                   'Email:    <a href="mailto:jameswatsonhomer@gmail.com" target="_blank" rel="noopener">jameswatsonhomer@gmail.com</a><br>' +
